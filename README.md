@@ -51,7 +51,12 @@ I’m also an occasional **Minecraft modding enthusiast**.
 
 ## Minecraft Mods
 
-### Client Utilities
+Lightweight, vanilla-friendly mods for Fabric and NeoForge — mostly maintained in [**StrangeQuark-Mods**](https://github.com/Strange-Quark-007/StrangeQuark-Mods).
+
+<details>
+<summary><strong>Client Utilities</strong></summary>
+
+<br/>
 
 [**Stashlight**](https://github.com/Strange-Quark-007/Stashlight)
 
@@ -65,7 +70,50 @@ I’m also an occasional **Minecraft modding enthusiast**.
 
   [![Mod Downloads](https://img.shields.io/modrinth/dt/ifAaCnHp?logo=modrinth&style=for-the-badge&labelColor=002244&color=164A7C)](https://modrinth.com/mod/mob-census) &nbsp;&nbsp;&nbsp;&nbsp; [![Mod Downloads](https://img.shields.io/curseforge/dt/1783897?logo=curseforge&style=for-the-badge&labelColor=002244&color=164A7C)](https://www.curseforge.com/minecraft/mc-mods/mob-census)
 
-### Redstone & Block Tweaks
+</details>
+
+<details>
+<summary><strong>Server Utilities & QoL</strong></summary>
+
+<br/>
+
+[**Allay Item Reservation**](https://github.com/Strange-Quark-007/StrangeQuark-Mods)
+
+- Prevents multiple Allays from competing for the same dropped item simultaneously.
+
+  [![Mod Downloads](https://img.shields.io/modrinth/dt/lBYYOpms?logo=modrinth&style=for-the-badge&labelColor=002244&color=164A7C)](https://modrinth.com/mod/allay-item-reservation) &nbsp;&nbsp;&nbsp;&nbsp; [![Mod Downloads](https://img.shields.io/curseforge/dt/1826287?logo=curseforge&style=for-the-badge&labelColor=002244&color=164A7C)](https://www.curseforge.com/minecraft/mc-mods/allay-item-reservation)
+
+[**Beacon In A Box**](https://github.com/Strange-Quark-007/StrangeQuark-Mods)
+
+- Pack and unpack entire beacon pyramids (including active effects) into a single Shulker Box.
+
+  [![Mod Downloads](https://img.shields.io/modrinth/dt/716XBO2I?logo=modrinth&style=for-the-badge&labelColor=002244&color=164A7C)](https://modrinth.com/mod/beacon-in-a-box) &nbsp;&nbsp;&nbsp;&nbsp; [![Mod Downloads](https://img.shields.io/curseforge/dt/1839387?logo=curseforge&style=for-the-badge&labelColor=002244&color=164A7C)](https://www.curseforge.com/minecraft/mc-mods/beacon-in-a-box)
+
+</details>
+
+<details>
+<summary><strong>Gameplay & Mechanics</strong></summary>
+
+<br/>
+
+[**Revert Zombie Reinforcement**](https://github.com/Strange-Quark-007/StrangeQuark-Mods)
+
+- Restores pre-1.21.2 behaviour: zombie reinforcements always spawn as zombies, not subtypes like drowned or husks.
+
+  [![Mod Downloads](https://img.shields.io/modrinth/dt/zUBCNMSA?logo=modrinth&style=for-the-badge&labelColor=002244&color=164A7C)](https://modrinth.com/mod/revert-zombie-reinforcement) &nbsp;&nbsp;&nbsp;&nbsp; [![Mod Downloads](https://img.shields.io/curseforge/dt/1447259?logo=curseforge&style=for-the-badge&labelColor=002244&color=164A7C)](https://www.curseforge.com/minecraft/mc-mods/revert-zombie-reinforcement)
+
+[**Drenched Wings**](https://github.com/Strange-Quark-007/StrangeQuark-Mods)
+
+- Blocks elytra use in liquids, applies environmental penalties, and enforces cooldowns. Fully configurable through server gamerules.
+
+  [![Mod Downloads](https://img.shields.io/modrinth/dt/IBRsFs5j?logo=modrinth&style=for-the-badge&labelColor=002244&color=164A7C)](https://modrinth.com/mod/drenched-wings) &nbsp;&nbsp;&nbsp;&nbsp; [![Mod Downloads](https://img.shields.io/curseforge/dt/1447270?logo=curseforge&style=for-the-badge&labelColor=002244&color=164A7C)](https://www.curseforge.com/minecraft/mc-mods/drenched-wings)
+
+</details>
+
+<details>
+<summary><strong>Redstone & Block Tweaks</strong></summary>
+
+<br/>
 
 [**Variable Copper Bulb Signal**](https://github.com/Strange-Quark-007/StrangeQuark-Mods)
 
@@ -79,19 +127,7 @@ I’m also an occasional **Minecraft modding enthusiast**.
 
   [![Mod Downloads](https://img.shields.io/modrinth/dt/4gvjX4E3?logo=modrinth&style=for-the-badge&labelColor=002244&color=164A7C)](https://modrinth.com/mod/analog-redstone-lamp) &nbsp;&nbsp;&nbsp;&nbsp; [![Mod Downloads](https://img.shields.io/curseforge/dt/1447280?logo=curseforge&style=for-the-badge&labelColor=002244&color=164A7C)](https://www.curseforge.com/minecraft/mc-mods/analog-redstone-lamp)
 
-### Gameplay & Mechanics
-
-[**Revert Zombie Reinforcement**](https://github.com/Strange-Quark-007/StrangeQuark-Mods)
-
-- Restores pre-1.21.2 behaviour: zombie reinforcements always spawn as zombies, not subtypes like drowned or husks.
-
-  [![Mod Downloads](https://img.shields.io/modrinth/dt/zUBCNMSA?logo=modrinth&style=for-the-badge&labelColor=002244&color=164A7C)](https://modrinth.com/mod/revert-zombie-reinforcement) &nbsp;&nbsp;&nbsp;&nbsp; [![Mod Downloads](https://img.shields.io/curseforge/dt/1447259?logo=curseforge&style=for-the-badge&labelColor=002244&color=164A7C)](https://www.curseforge.com/minecraft/mc-mods/revert-zombie-reinforcement)
-
-[**Drenched Wings**](https://github.com/Strange-Quark-007/StrangeQuark-Mods)
-
-- Blocks elytra use in liquids, applies environmental penalties, and enforces cooldowns. Fully configurable through server gamerules.
-
-  [![Mod Downloads](https://img.shields.io/modrinth/dt/IBRsFs5j?logo=modrinth&style=for-the-badge&labelColor=002244&color=164A7C)](https://modrinth.com/mod/drenched-wings) &nbsp;&nbsp;&nbsp;&nbsp; [![Mod Downloads](https://img.shields.io/curseforge/dt/1447270?logo=curseforge&style=for-the-badge&labelColor=002244&color=164A7C)](https://www.curseforge.com/minecraft/mc-mods/drenched-wings)
+</details>
 
 <br/>
 
