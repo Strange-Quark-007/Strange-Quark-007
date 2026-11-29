@@ -1,9 +1,7 @@
 # 👋 Hi, I'm Yasin | Full-Stack Developer
 
-I specialize in **frontend development** with **React & Next.js** and have experience in backend technologies.  
-I build **practical tools** that **solve real problems**, like **Swiss Tools**, **Hot Drop**, **Minecraft Mod Sync**, and **Immich Downloader**.  
-I go by "**Strange Quark**", a pseudonym inspired by my **B.Tech in Physics**.  
-I’m also an occasional **Minecraft modding enthusiast**.
+Full-stack developer specializing in **React & Next.js** with backend experience in **Node.js** and **Java**, building practical tools like **Swiss Tools**, **Hot Drop**, and **Minecraft Mod Monorepo**.  
+I go by **Strange Quark** (inspired by my **B.Tech in Physics**) and also build lightweight **Minecraft mods** for Fabric and NeoForge.
 
 <br/>
 
